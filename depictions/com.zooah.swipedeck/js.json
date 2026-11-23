@@ -70,7 +70,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.6.7-6"
+          "text": "0.6.7-16"
         },
         {
           "class": "DepictionTableTextView",
@@ -88,6 +88,14 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "#### 版本: 0.6.7-16\n- 修复 ios17 vpn 管理页面显示的 vpn 名称不对、vpn点击无法连接问题+1；\n- 修复 ios17 系统手势区域可能出现重叠的问题；\n- 修复 ios17 系统物理静音键、3D快捷方式中的微信扫一扫和微信付款可能无法触发的问题；\n- 修复“打开链接”功能，URL不能输入中文的问题；\n- 修复 ios16 系统，可能导致大字卡顿的问题；"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,

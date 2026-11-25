@@ -70,7 +70,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.6.7-16"
+          "text": "0.6.8-1"
         },
         {
           "class": "DepictionTableTextView",
@@ -88,6 +88,14 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "#### 版本: 0.6.8-1\n- 内置功能增加“Snapper3普通模式”、“Snapper3即时模式”和“Snapper3最近截图”三项；\n- 修复 ios17 vpn 管理页面显示的 vpn 名称不对、vpn点击无法连接问题+2；\n- 修复 ios17 添加链接时，输入正确的深链地址却提示链接地址无效的问题；"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,

@@ -283,3 +283,22 @@ Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以�
 Author: zooah212
 Name: SwipeDeck - 快捷助手
 
+Package: com.zooah.swipedeck
+Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
+Version: 0.6.9-6
+Architecture: iphoneos-arm64
+Maintainer: zooah212
+Installed-Size: 8480
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/SwipeDeck-0.6.9-6.deb
+Size: 2708734
+MD5sum: 91ed8667cd7342ce345a5468ea5c4b88
+SHA1: c814234d1d5431b3d7ee05ebf5a869a47b5e0c04
+SHA256: 1459d8d7ecf167cb4269583f2748a3427fac7bd360ed32ff4c84f0f5f0ce0f87
+Section: Tweaks
+Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
+Author: zooah212
+Name: SwipeDeck - 快捷助手
+

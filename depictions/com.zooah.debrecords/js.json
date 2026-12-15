@@ -65,7 +65,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.2.2"
+          "text": "1.2.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -86,7 +86,15 @@
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
-          "markdown": "#### 版本: 1.2.2\n- ⭐解除和 SwipeDeck-快捷助手的绑定，插件单独可免费使用；；"
+          "markdown": "#### 版本: 1.2.4\n- 修复安全模式记录、重启记录会出现重复记录的情况；\n- 修复插件安装记录中可能会误记录sileo的安装或卸载；"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "#### 版本: 1.2.2\n- ⭐解除和 SwipeDeck-快捷助手的绑定，插件单独可免费使用；"
         },
         {
           "class": "DepictionSeparatorView"

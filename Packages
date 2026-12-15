@@ -98,15 +98,15 @@ Icon: https://zooah212.github.io/repo/icons/DebRecords.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
 Version: 1.2.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: zooah212
 Installed-Size: 1736
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/DebRecords-1.2.1-roothide.deb
-Size: 335782
-MD5sum: 9703b5b2bc6397e3c1f81ba8c3bd06bd
-SHA1: 644300dc21689aecd4f9dceb90f4c7a0e97907d0
-SHA256: f9b5095cf1bad48be27ef72a409f13305c15591275c6be906cd383295ed4083b
+Filename: debs/DebRecords-1.2.1-rootless.deb
+Size: 334882
+MD5sum: fb8b03544c4dfca277a22c722f7c9b66
+SHA1: 9ceee64c42bbb9d004e5b93e0b410ce73753d5bf
+SHA256: 20083b821c693c53c9f8a44e26872cf47fd5c709d000625a56ace204c1bd0f06
 Section: Tweaks
 Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
 Author: zooah212
@@ -117,15 +117,15 @@ Icon: https://zooah212.github.io/repo/icons/DebRecords.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
 Version: 1.2.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: zooah212
 Installed-Size: 1736
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/DebRecords-1.2.1-rootless.deb
-Size: 334882
-MD5sum: fb8b03544c4dfca277a22c722f7c9b66
-SHA1: 9ceee64c42bbb9d004e5b93e0b410ce73753d5bf
-SHA256: 20083b821c693c53c9f8a44e26872cf47fd5c709d000625a56ace204c1bd0f06
+Filename: debs/DebRecords-1.2.1-roothide.deb
+Size: 335782
+MD5sum: 9703b5b2bc6397e3c1f81ba8c3bd06bd
+SHA1: 644300dc21689aecd4f9dceb90f4c7a0e97907d0
+SHA256: f9b5095cf1bad48be27ef72a409f13305c15591275c6be906cd383295ed4083b
 Section: Tweaks
 Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
 Author: zooah212
@@ -164,6 +164,44 @@ Size: 335384
 MD5sum: 52cf15093854247875dd36a13ee30ba1
 SHA1: aac3640fe97ccfbf72b792468aa6d1d8a704ff0f
 SHA256: 14650a5dbfa69f1584ed68f2bc02d00a1f293231e1d2c5738194a043585d0545
+Section: Tweaks
+Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
+Author: zooah212
+Name: DebRecords
+
+Package: com.zooah.debrecords
+Icon: https://zooah212.github.io/repo/icons/DebRecords.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
+Version: 1.2.4
+Architecture: iphoneos-arm64e
+Maintainer: zooah212
+Installed-Size: 1752
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/DebRecords-1.2.4-roothide.deb
+Size: 338592
+MD5sum: 5f413143eb24941a23a15fc81878e4e3
+SHA1: a7a52cf10e46886cf73e178dfeb7d01dcf4877b4
+SHA256: ec365104ebaa3f73fdfd07b0021ea6381cfb34b8f7aee81e2422d472400a2ffb
+Section: Tweaks
+Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
+Author: zooah212
+Name: DebRecords
+
+Package: com.zooah.debrecords
+Icon: https://zooah212.github.io/repo/icons/DebRecords.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
+Version: 1.2.4
+Architecture: iphoneos-arm64
+Maintainer: zooah212
+Installed-Size: 1752
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/DebRecords-1.2.4-rootless.deb
+Size: 339666
+MD5sum: 58b81e598a3623d8204bdc5cf5e7bf74
+SHA1: 25151de7c5378799e8cc60564f23205f7b81ecb8
+SHA256: be7f31c731beeb9ded627074117e99da217c0f49b4e80da5e508ccb04ab6060b
 Section: Tweaks
 Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
 Author: zooah212
@@ -211,63 +249,6 @@ Package: com.zooah.swipedeck
 Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
-Version: 0.6.6-6
-Architecture: iphoneos-arm64
-Maintainer: zooah212
-Installed-Size: 8280
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/SwipeDeck-0.6.6-6.deb
-Size: 2637810
-MD5sum: 680250378895949b655a82f74938884a
-SHA1: 10b73a77555d3bfb01faeff924599eeee61097a1
-SHA256: 9acd2aff2b5ee442e0575b2cce8dfeb04f865fde17adc818cdc26396ed5a4773
-Section: Tweaks
-Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
-Author: zooah212
-Name: SwipeDeck - 快捷助手
-
-Package: com.zooah.swipedeck
-Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
-Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
-Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
-Version: 0.6.7-16
-Architecture: iphoneos-arm64
-Maintainer: zooah212
-Installed-Size: 8384
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/SwipeDeck-0.6.7-16.deb
-Size: 2672944
-MD5sum: 0c725b7c549c9b34a9f5fb34d4633bb9
-SHA1: a4a3bf9ee265e15501a149fd36b02db1efa5efb1
-SHA256: 58d37a98f055848f286dea4009f5b79b884f74919ddab8277a41143e59618450
-Section: Tweaks
-Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
-Author: zooah212
-Name: SwipeDeck - 快捷助手
-
-Package: com.zooah.swipedeck
-Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
-Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
-Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
-Version: 0.6.8-26
-Architecture: iphoneos-arm64
-Maintainer: zooah212
-Installed-Size: 8448
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/SwipeDeck-0.6.8-26.deb
-Size: 2686564
-MD5sum: c7c10fd0007f71b20cc50b8f110778d0
-SHA1: 87e414f2ee221074595be2219b228b220bba54ca
-SHA256: d0ffe600f53fa275016cc6b0f4d1ad4127b664f31b63d10a0aa317c366bb4480
-Section: Tweaks
-Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
-Author: zooah212
-Name: SwipeDeck - 快捷助手
-
-Package: com.zooah.swipedeck
-Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
-Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
-Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
 Version: 0.6.8-5
 Architecture: iphoneos-arm64
 Maintainer: zooah212
@@ -287,16 +268,35 @@ Package: com.zooah.swipedeck
 Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
-Version: 0.6.9-6
+Version: 0.6.9-12
+Architecture: iphoneos-arm64e
+Maintainer: zooah212
+Installed-Size: 8468
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/SwipeDeck-0.6.9-12-roothide.deb
+Size: 2701874
+MD5sum: 55de667e1c5f0e9d5281ce7ee9b44669
+SHA1: f873d7e43a8a55e97b8e0516c31c7757b51dffdc
+SHA256: 96c9ad5710651d037c7d0dcd32bea8c1c85707682606192b0ef3778f30539014
+Section: Tweaks
+Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
+Author: zooah212
+Name: SwipeDeck - 快捷助手
+
+Package: com.zooah.swipedeck
+Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
+Version: 0.6.9-12
 Architecture: iphoneos-arm64
 Maintainer: zooah212
-Installed-Size: 8480
+Installed-Size: 8468
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/SwipeDeck-0.6.9-6.deb
-Size: 2708734
-MD5sum: 91ed8667cd7342ce345a5468ea5c4b88
-SHA1: c814234d1d5431b3d7ee05ebf5a869a47b5e0c04
-SHA256: 1459d8d7ecf167cb4269583f2748a3427fac7bd360ed32ff4c84f0f5f0ce0f87
+Filename: debs/SwipeDeck-0.6.9-12-rootless.deb
+Size: 2709612
+MD5sum: 69f712c2703febcdd9ce65a9e82fef9a
+SHA1: 8640b7e576ab0aedfcdcd0ec406a09219365f41d
+SHA256: 912206f14f09b1ca8afa6ef132d312028ed94f3826dbfbc3f8bafb857c507b8a
 Section: Tweaks
 Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
 Author: zooah212

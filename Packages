@@ -302,3 +302,79 @@ Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以�
 Author: zooah212
 Name: SwipeDeck - 快捷助手
 
+Package: com.zooah.swipedeck
+Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
+Version: 0.6.9-18
+Architecture: iphoneos-arm64e
+Maintainer: zooah212
+Installed-Size: 8488
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/SwipeDeck-0.6.9-18-roothide.deb
+Size: 2704816
+MD5sum: ed0abc40811b1288a02b3bad4305c90c
+SHA1: acdebca9fe92894ccb273fe162453de3ef60f437
+SHA256: 9d4958aa0b7dc1aaaa287730e99aca20cdea3a5856ad32647785b3600762e36d
+Section: Tweaks
+Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
+Author: zooah212
+Name: SwipeDeck - 快捷助手
+
+Package: com.zooah.swipedeck
+Icon: https://zooah212.github.io/repo/icons/SwipeDeck.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.swipedeck/
+Version: 0.6.9-18
+Architecture: iphoneos-arm64
+Maintainer: zooah212
+Installed-Size: 8536
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/SwipeDeck-0.6.9-18-rootless.deb
+Size: 2712898
+MD5sum: 2d66bf551980957891ce316ed21fb1c6
+SHA1: 16eaae8d0ade68cf49a83d7d40693eac9dfad05f
+SHA256: 7ea05eb17de260eb50e91bfdd4db960935eca08d5c05a67d22c2515b503d1563
+Section: Tweaks
+Description: SwipeDeck - 快捷助手，是一款功能触发型插件，可以通过多种方式主动或被动方式调用 ios 系统的功能。
+Author: zooah212
+Name: SwipeDeck - 快捷助手
+
+Package: com.zooah.zooglass
+Icon: https://zooah212.github.io/repo/icons/ZooGlass.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/
+Version: 1.5.21
+Architecture: iphoneos-arm64
+Maintainer: zooah
+Installed-Size: 4288
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.libsandy (>= 1.1.6), com.opa334.altlist
+Filename: debs/ZooGlass-1.5.21-rootless.deb
+Size: 860130
+MD5sum: 859af43ae6c4e23d33ca7405ff714037
+SHA1: de5851a075e88d0bb911c793c06bc24aa91a092c
+SHA256: 8599439c0219692b3f2b6400f04dc8e0668cf02c4d0b2595e7f90a1f12f95861
+Section: Tweaks
+Description: ZooGlass 是一款液态玻璃插件，锁屏时间、锁屏页面的进入和退出、桌面小组件、Dock 栏、控制中心实现液态玻璃效果，支持玻璃的运动高光、景深效果、锁屏收纳栏、锁屏水波纹。需使用 SwipeDeck-快捷助手 的激活码激活。
+Author: zooah
+Name: ZooGlass
+
+Package: com.zooah.zooglass
+Icon: https://zooah212.github.io/repo/icons/ZooGlass.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/
+Version: 1.5.21
+Architecture: iphoneos-arm64e
+Maintainer: zooah
+Installed-Size: 4288
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.libsandy (>= 1.1.6), com.opa334.altlist
+Filename: debs/ZooGlass-1.5.21-roothide.deb
+Size: 859498
+MD5sum: be5f2bd83747f91d75913e7d035958ee
+SHA1: 898ccc18e2d6d4068d5faa90b94a05bee64a0aef
+SHA256: ecce079f641fc9b438623270cc74bdef78ac4f11529f7b5d961ee84e2af891f9
+Section: Tweaks
+Description: ZooGlass 是一款液态玻璃插件，锁屏时间、锁屏页面的进入和退出、桌面小组件、Dock 栏、控制中心实现液态玻璃效果，支持玻璃的运动高光、景深效果、锁屏收纳栏、锁屏水波纹。需使用 SwipeDeck-快捷助手 的激活码激活。
+Author: zooah
+Name: ZooGlass
+

@@ -1,0 +1,106 @@
+{
+  "minVersion": "0.3",
+  "class": "DepictionTabView",
+  "tintColor": "#667eea",
+  "tabs": [
+    {
+      "tabname": "插件介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{180, 373}",
+          "screenshots": [
+            {
+              "url": "https://zooah212.github.io/repo/depictions/com.zooah.zooglass/screenshots/1.jpg",
+              "accessibilityText": "ZooGlass 预览图 1",
+              "video": false
+            },
+            {
+              "url": "https://zooah212.github.io/repo/depictions/com.zooah.zooglass/screenshots/2.jpg",
+              "accessibilityText": "ZooGlass 预览图 2",
+              "video": false
+            },
+            {
+              "url": "https://zooah212.github.io/repo/depictions/com.zooah.zooglass/screenshots/3.jpg",
+              "accessibilityText": "ZooGlass 预览图 3",
+              "video": false
+            },
+            {
+              "url": "https://zooah212.github.io/repo/depictions/com.zooah.zooglass/screenshots/4.jpg",
+              "accessibilityText": "ZooGlass 预览图 4",
+              "video": false
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "## 描述\nZooGlass 是一款液态玻璃插件，复刻了 @dylv 大佬 Liquid(Gl)ass 插件的一部分效果。锁屏时间、锁屏页面的进入和退出、桌面小组件、Dock 栏、控制中心实现了液态玻璃效果，同时支持玻璃的运动高光效果。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "## 功能特性\n- **锁屏时间**：在原效果基础上，增加了时间字体的等宽效果；时间高光可调；日期格式可调；\n- **桌面小组件**：在原有基础上做优化，将手动填写应用 id 改为选择的方式，并增加了其他设置项；\n- **景深效果**：新增功能，可以实现锁屏壁纸的景深效果，安装后需要在插件设置中下载模型；\n- **锁屏收纳栏**：目前仅支持 iOS15 系统；\n- **锁屏水波纹**：锁屏点击出现水波纹的特效；\n- **运动高光**：玻璃的运动高光效果。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "## 激活方式\nZooGlass 插件不单独售卖，需要使用 [ SwipeDeck-快捷助手 ] 的激活码激活。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "zooah212"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.5.21"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的系统",
+          "text": "iOS 15.0 - 17.x"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的越狱类型",
+          "text": "Dopamine、Relaxin"
+        }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "#### 版本: 1.5.21\n- 首个版本发布；\n- 锁屏时间、锁屏页面的进入和退出、桌面小组件、Dock 栏、控制中心实现液态玻璃效果，支持玻璃的运动高光效果；\n- 锁屏时间增加时间字体等宽效果，时间高光可调，日期格式可调；\n- 桌面小组件将手动填写应用 id 改为选择的方式，并增加其他设置项；\n- 新增景深效果，可实现锁屏壁纸的景深效果，安装后需在插件设置中下载模型；\n- 新增锁屏收纳栏（目前仅支持 iOS15 系统）；\n- 新增锁屏水波纹特效；\n- 插件在 iOS15 rootless 环境开发，已做 iOS15、iOS16、iOS17 的适配。"
+        }
+      ]
+    },
+    {
+      "tabname": "本源公告",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "## zooah's Repo\n\n- 本源提供 DebRecords、SwipeDeck、ZooGlass、GameScreen、Griddy 等插件\n- 插件安装后出现问题请卸载\n- 本人开发插件仅供学习、测试使用\n- Q群:20231280"
+        }
+      ]
+    }
+  ]
+}

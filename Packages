@@ -60,15 +60,15 @@ Icon: https://zooah212.github.io/repo/icons/DebRecords.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
 Version: 1.2.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: zooah212
 Installed-Size: 1704
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/DebRecords-1.2.0-rootless.deb
-Size: 323232
-MD5sum: a7867e5060f74a99c5106e2b8ae251c8
-SHA1: 6e1af6ec5213d45b3771d87be8f6b9f8281e2998
-SHA256: b448e764f0e978228445fd24591ea49d9ab5987ff50f2f70305ceeeaa1329992
+Filename: debs/DebRecords-1.2.0-roothide.deb
+Size: 323960
+MD5sum: 219556e42120cb3690a7db2188fce730
+SHA1: 3b0188ef27a61bf38d2075686acb8ee1887e4c1e
+SHA256: 2be0a552e669e976509e09dd3ce78ca5631ea55c5273633bb9e4d10d7eae9111
 Section: Tweaks
 Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
 Author: zooah212
@@ -79,15 +79,15 @@ Icon: https://zooah212.github.io/repo/icons/DebRecords.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
 Version: 1.2.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: zooah212
 Installed-Size: 1704
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/DebRecords-1.2.0-roothide.deb
-Size: 323960
-MD5sum: 219556e42120cb3690a7db2188fce730
-SHA1: 3b0188ef27a61bf38d2075686acb8ee1887e4c1e
-SHA256: 2be0a552e669e976509e09dd3ce78ca5631ea55c5273633bb9e4d10d7eae9111
+Filename: debs/DebRecords-1.2.0-rootless.deb
+Size: 323232
+MD5sum: a7867e5060f74a99c5106e2b8ae251c8
+SHA1: 6e1af6ec5213d45b3771d87be8f6b9f8281e2998
+SHA256: b448e764f0e978228445fd24591ea49d9ab5987ff50f2f70305ceeeaa1329992
 Section: Tweaks
 Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
 Author: zooah212
@@ -174,15 +174,15 @@ Icon: https://zooah212.github.io/repo/icons/DebRecords.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
 Version: 1.2.4
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: zooah212
 Installed-Size: 1752
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/DebRecords-1.2.4-roothide.deb
-Size: 338592
-MD5sum: 5f413143eb24941a23a15fc81878e4e3
-SHA1: a7a52cf10e46886cf73e178dfeb7d01dcf4877b4
-SHA256: ec365104ebaa3f73fdfd07b0021ea6381cfb34b8f7aee81e2422d472400a2ffb
+Filename: debs/DebRecords-1.2.4-rootless.deb
+Size: 339666
+MD5sum: 58b81e598a3623d8204bdc5cf5e7bf74
+SHA1: 25151de7c5378799e8cc60564f23205f7b81ecb8
+SHA256: be7f31c731beeb9ded627074117e99da217c0f49b4e80da5e508ccb04ab6060b
 Section: Tweaks
 Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
 Author: zooah212
@@ -193,15 +193,15 @@ Icon: https://zooah212.github.io/repo/icons/DebRecords.png
 Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/js.json
 Depiction: https://zooah212.github.io/repo/depictions/com.zooah.debrecords/
 Version: 1.2.4
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: zooah212
 Installed-Size: 1752
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/DebRecords-1.2.4-rootless.deb
-Size: 339666
-MD5sum: 58b81e598a3623d8204bdc5cf5e7bf74
-SHA1: 25151de7c5378799e8cc60564f23205f7b81ecb8
-SHA256: be7f31c731beeb9ded627074117e99da217c0f49b4e80da5e508ccb04ab6060b
+Filename: debs/DebRecords-1.2.4-roothide.deb
+Size: 338592
+MD5sum: 5f413143eb24941a23a15fc81878e4e3
+SHA1: a7a52cf10e46886cf73e178dfeb7d01dcf4877b4
+SHA256: ec365104ebaa3f73fdfd07b0021ea6381cfb34b8f7aee81e2422d472400a2ffb
 Section: Tweaks
 Description: DebRecords 插件用于记录插件的安装、卸载或升级信息；可以对单个插件、用户插件、所有插件进行备份，支持异步备份和增量备份；支持记录 SpringBoard 重启的相关信息；支持记录手机进入安全模式的相关信息；支持记录手机重启的相关信息。
 Author: zooah212

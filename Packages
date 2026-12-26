@@ -378,3 +378,41 @@ Description: ZooGlass 是一款液态玻璃插件，锁屏时间、锁屏页面�
 Author: zooah
 Name: ZooGlass
 
+Package: com.zooah.zooglass
+Icon: https://zooah212.github.io/repo/icons/ZooGlass.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/
+Version: 1.6.2
+Architecture: iphoneos-arm64
+Maintainer: zooah
+Installed-Size: 4288
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.libsandy (>= 1.1.6), com.opa334.altlist
+Filename: debs/ZooGlass-1.6.2-rootless.deb
+Size: 861414
+MD5sum: e2f973ff5cda1cb03479ca5e6585d8a7
+SHA1: 5c6d6e04ab54363e2265c216c8de35be82cbdf26
+SHA256: 225c4fd0d6a59e5560ca603a2d1fe4e0579026976db362dee187dda0e5b744ea
+Section: Tweaks
+Description: ZooGlass 是一款液态玻璃插件，锁屏时间、锁屏页面的进入和退出、桌面小组件、Dock 栏、控制中心实现液态玻璃效果，支持玻璃的运动高光、景深效果、锁屏收纳栏、锁屏水波纹。需使用 SwipeDeck-快捷助手 的激活码激活。
+Author: zooah
+Name: ZooGlass
+
+Package: com.zooah.zooglass
+Icon: https://zooah212.github.io/repo/icons/ZooGlass.png
+Sileodepiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/js.json
+Depiction: https://zooah212.github.io/repo/depictions/com.zooah.zooglass/
+Version: 1.6.2
+Architecture: iphoneos-arm64e
+Maintainer: zooah
+Installed-Size: 4288
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.libsandy (>= 1.1.6), com.opa334.altlist
+Filename: debs/ZooGlass-1.6.2-roothide.deb
+Size: 859486
+MD5sum: d9a9eeec70e20239215faeaf2b2c511b
+SHA1: aa74583ebe83e723603fadf661e940c50be6496d
+SHA256: 742cbde62ccb742609a74f40dcb1a0364dd72b7e4e7b4a5e87cb1ff82b802a70
+Section: Tweaks
+Description: ZooGlass 是一款液态玻璃插件，锁屏时间、锁屏页面的进入和退出、桌面小组件、Dock 栏、控制中心实现液态玻璃效果，支持玻璃的运动高光、景深效果、锁屏收纳栏、锁屏水波纹。需使用 SwipeDeck-快捷助手 的激活码激活。
+Author: zooah
+Name: ZooGlass
+

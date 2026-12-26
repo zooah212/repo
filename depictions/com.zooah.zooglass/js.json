@@ -66,7 +66,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.5.21"
+          "text": "1.6.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,14 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "#### 版本: 1.6.2\n- 锁屏时间字体数字可调为等宽，减少时间变化时的抖动；\n- 其他优化，包括日志、性能；"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
